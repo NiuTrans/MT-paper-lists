@@ -19,6 +19,8 @@
     - [2018](#2018-3)
   - [CCL](#ccl)
     - [2024](#2024)
+  - [EACL](#eacl)
+    - [2023](#2023)
 - [List by Area](#list-by-area)
   - [Deep Transformer](#deep-transformer)
   - [Fast RNN](#fast-rnn)
@@ -1931,6 +1933,16 @@
     *Pengcheng Huang, Yongyu Mu, Yuzhang Wu, Bei Li, Chunyang Xiao, Tong Xiao, Jingbo Zhu*
 
     **Domain**: Practical Problems in Machine Translation
+
+### EACL
+
+#### 2023
+
+1. **Noisy Parallel Data Alignment.** [paper](https://aclanthology.org/2023.findings-eacl.111/)
+
+    *Ruoyu Xie, Antonios Anastasopoulos*
+
+    **Domain**: Low-resource, Word Alignment
 
 
 ## List by Area
